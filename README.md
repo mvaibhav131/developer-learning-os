@@ -4,7 +4,7 @@ A personal learning platform for developers. Lessons, the videos that go with th
 
 > Status: working and still growing. About 56 lessons are written. The other ~240 titles are on the curriculum and clearly marked **planned**, and they never count as progress. See [What works today](#what-works-today).
 
-## What works today
+## What works today.
 
 | Area | Status |
 | --- | --- |
@@ -19,7 +19,7 @@ A personal learning platform for developers. Lessons, the videos that go with th
 
 Not built yet, and marked as such in the app: analytics, flashcards, notes, playground, architecture designer, RAG lab, AI tutor and mock interviews.
 
-## Run it
+## Run it.
 
 ### With Docker (one container)
 
@@ -35,7 +35,7 @@ A prebuilt image is published to GitHub Container Registry on every push to `mai
 docker run -d --name dlos -p 8080:4000 -e PUBLIC_URL=http://localhost:8080 -e APP_TIMEZONE=Asia/Kolkata -v dlos-data:/data ghcr.io/mvaibhav131/developer-learning-os:latest
 ```
 
-### For development
+### For development.
 
 Requirements: Node.js 22 and pnpm 10.
 
