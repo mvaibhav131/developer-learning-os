@@ -1,4 +1,4 @@
-# Developer Learning OS
+# Developer Learning OS.
 
 A personal learning platform for developers. Lessons, the videos that go with them, quizzes, a built-in coding editor for DSA practice and an English-for-developers track all live inside one app. Your progress is saved in a SQLite file that you own. There is no account system, no tracking and no paid API key.
 
